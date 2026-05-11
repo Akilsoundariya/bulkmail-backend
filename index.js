@@ -4,8 +4,9 @@ const nodemailer = require("nodemailer");
 const mongoose = require("mongoose");
 
 const app = express();
-
-app.use(cors());
+app.use(cors({
+  origin: "*"
+}));
 app.use(express.json());
 mongoose.connect(
 "mongodb://akilsoundariyaselvaraj_db_user:nAmCVKvz6lw2Ay7Z@ac-2ehxz5a-shard-00-00.tfxmllr.mongodb.net:27017,ac-2ehxz5a-shard-00-01.tfxmllr.mongodb.net:27017,ac-2ehxz5a-shard-00-02.tfxmllr.mongodb.net:27017/passkey?ssl=true&replicaSet=atlas-rgvxit-shard-0&authSource=admin&retryWrites=true&w=majority&appName=Cluster0"
